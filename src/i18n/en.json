@@ -7,13 +7,20 @@
     "contact": "Contact"
   },
   "hero": {
-    "title": "Pre kadého",
+    "title": "Pre každého",
     "subtitle": "Online Slovak Language School",
     "description": "Learn Slovak online. We help with university admission in Slovakia for students from Russia and Slovakia.",
-    "cta": "Start Learning"
+    "cta": "Start Learning",
+    "stats": {
+      "students": "students",
+      "admitted": "admitted to universities",
+      "universities": "top universities",
+      "experience": "years of experience"
+    }
   },
   "advantages": {
     "title": "Why Choose Us?",
+    "subtitle": "We have created conditions for comfortable and effective learning",
     "online": {
       "title": "Online from Home",
       "description": "Study from anywhere in the world — all you need is internet and motivation"
@@ -33,7 +40,47 @@
   },
   "about": {
     "title": "About Us",
-    "text": "Pre kadého is an online Slovak language school for students from Russia and Slovakia. We help not only to learn the language but also to successfully enroll in Slovak universities. Our teachers are native speakers with experience working with international students."
+    "text": "Pre kadého is an online Slovak language school for students from Russia and Slovakia. We help not only to learn the language but also to successfully enroll in Slovak universities. Our teachers are native speakers with experience working with international students.",
+    "subtitle_online": "Learn Slovak with the best teachers online",
+    "link_teachers": "Meet our teachers"
+  },
+  "universities": {
+    "graduates_study": "Our graduates study at"
+  },
+  "testimonials": {
+    "title": "Student Reviews",
+    "subtitle": "What our students say about learning"
+  },
+  "cta": {
+    "title": "Ready to start learning Slovak?",
+    "description": "Sign up for a free consultation and we will choose the best program for you",
+    "button": "Get a consultation"
+  },
+  "how_it_works": {
+    "title": "How it works",
+    "step1_title": "Sign up via Telegram",
+    "step1_description": "Contact us and get a free consultation",
+    "step2_title": "Choose a course and start learning",
+    "step2_description": "We'll select a program for your level and goals",
+    "step3_title": "Enroll in university with us",
+    "step3_description": "We'll help with documents and admission"
+  },
+  "teacher_egor": {
+    "name": "Antonov Egor",
+    "title": "Slovak Language Teacher C2",
+    "bio": "Choosing me, you get a guarantee of success in communication skills in any field in Slovak. Studied at the best language school in Slovakia at Matej Bel University, received education at the best technical university in Slovakia (STU). I help with admission to Slovak universities, document preparation and practice with native speakers.",
+    "education_label": "Education:",
+    "experience_label": "Work experience:",
+    "education": [
+      "Univerzita Mateja Bela v Banskej Bystrici",
+      "Slovenská technická univerzita v Bratislave (STU)",
+      "Speak ASAP"
+    ],
+    "experience": [
+      "Land Rover (Jaguar) Slovakia",
+      "Speak ASAP Language School",
+      "More than 5 years of individual and group lessons"
+    ]
   },
   "courses_preview": {
     "title": "Our Courses",
