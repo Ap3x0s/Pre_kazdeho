@@ -1,0 +1,217 @@
+{
+  "nav": {
+    "home": "Home",
+    "teachers": "Teachers",
+    "courses": "Courses",
+    "admission": "Admission",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Pre kadého",
+    "subtitle": "Online Slovak Language School",
+    "description": "Learn Slovak online. We help with university admission in Slovakia for students from Russia and Slovakia.",
+    "cta": "Start Learning"
+  },
+  "advantages": {
+    "title": "Why Choose Us?",
+    "online": {
+      "title": "Online from Home",
+      "description": "Study from anywhere in the world — all you need is internet and motivation"
+    },
+    "teachers": {
+      "title": "Experienced Teachers",
+      "description": "Professional teachers with years of experience teaching Slovak"
+    },
+    "admission": {
+      "title": "University Admission",
+      "description": "Full support with admission to the best universities in Slovakia"
+    },
+    "schedule": {
+      "title": "Flexible Schedule",
+      "description": "Choose a convenient time for lessons — we adapt to you"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "text": "Pre kadého is an online Slovak language school for students from Russia and Slovakia. We help not only to learn the language but also to successfully enroll in Slovak universities. Our teachers are native speakers with experience working with international students."
+  },
+  "courses_preview": {
+    "title": "Our Courses",
+    "view_all": "All Courses"
+  },
+  "courses_page": {
+    "subtitle_label": "Study Programs"
+  },
+  "courses": {
+    "title": "Our Courses",
+    "subtitle": "Choose the level that suits you",
+    "duration": "Duration",
+    "format": "Format",
+    "online": "Online",
+    "program": "What you will learn",
+    "schedule": "Schedule",
+    "price": "Price",
+    "price_info": "Contact us on Telegram — first lesson is free",
+    "signup": "Sign up via Telegram",
+    "first_free": "First consultation is free",
+    "difficulty": "Difficulty level",
+    "faq": "Frequently Asked Questions",
+    "features": {
+      "small_groups": "Small groups up to 8 students",
+      "listening": "Listening from scratch",
+      "certificate": "Certificate upon completion",
+      "speaking": "Speaking practice",
+      "exam_prep": "Exam preparation",
+      "partner_exercises": "Partner exercises",
+      "academic": "Academic Slovak",
+      "uni_prep": "University preparation",
+      "media_analysis": "Media text analysis"
+    },
+    "levels": {
+      "a0a1": {
+        "name": "Beginner (A0–A1)",
+        "description": "Perfect for complete beginners. Learn basic phrases, reading, and pronunciation.",
+        "duration": "3 months",
+        "program": [
+          "Basic phrases and greetings",
+          "Alphabet and pronunciation",
+          "Reading simple texts",
+          "Basic grammar"
+        ],
+        "schedule": "2 lessons per week, 60 minutes each"
+      },
+      "a2b1": {
+        "name": "Intermediate (A2–B1)",
+        "description": "For those who already know the basics. Advanced grammar, conversation practice, exam preparation.",
+        "duration": "6 months",
+        "program": [
+          "Advanced grammar",
+          "Conversation practice",
+          "Listening and comprehension",
+          "Exam preparation"
+        ],
+        "schedule": "2 lessons per week, 60 minutes each"
+      },
+      "b2plus": {
+        "name": "Advanced (B2+)",
+        "description": "For confident users. Academic Slovak, university preparation.",
+        "duration": "6 months",
+        "program": [
+          "Academic Slovak",
+          "Essay writing",
+          "Text analysis",
+          "University preparation"
+        ],
+        "schedule": "2 lessons per week, 90 minutes each"
+      }
+    },
+    "faq_items": {
+      "how": "How do lessons work?",
+      "how_answer": "Lessons are held online via video call. You will receive a link to the lesson and all necessary materials.",
+      "book": "Do I need a textbook?",
+      "book_answer": "We provide all study materials electronically. Additional textbooks are recommended but not required.",
+      "miss": "Can I miss a lesson?",
+      "miss_answer": "Yes, you can miss up to 2 lessons per course. We will provide a recording and homework."
+    }
+  },
+  "teachers": {
+    "title": "Our Teachers",
+    "subtitle": "Experienced professionals who love teaching Slovak",
+    "experience": "years of experience",
+    "bio": "More",
+    "placeholder_bio": "Experienced Slovak language teacher with years of working with international students. Specializes in communicative teaching methods."
+  },
+  "admission": {
+    "title": "Admission to Slovakia",
+    "subtitle": "Everything you need to know about applying to Slovak universities",
+    "page_label": "Admission",
+    "universities_subtitle": "Top Slovak universities where our graduates successfully apply",
+    "students_count": "students",
+    "founded_in": "Founded in",
+    "requirements": "Requirements",
+    "deadlines": "Deadlines",
+    "universities": "Popular Universities",
+    "consultation": "Free consultation on Telegram",
+    "cta_free": "Free",
+    "cta_title": "Need help with admission?",
+    "cta_description": "Our specialists will consult you for free on all questions about admission to Slovak universities",
+    "cta_button": "Contact via Telegram",
+    "requirements_items": {
+      "language": {
+        "title": "Slovak Language Certificate",
+        "content": "A B1 or B2 level certificate is required for university admission, depending on the program."
+      },
+      "diploma": {
+        "title": "Diploma / Certificate with Notarized Translation",
+        "content": "You must provide a translated and certified document of your education."
+      },
+      "passport": {
+        "title": "Passport",
+        "content": "A valid passport with at least 6 months of validity remaining."
+      },
+      "medical": {
+        "title": "Medical Certificate",
+        "content": "A health certificate translated into Slovak."
+      }
+    },
+    "deadlines_items": {
+      "when_apply": {
+        "title": "When to apply?",
+        "content": "Applications usually open from February to April. We recommend starting preparation a year in advance."
+      },
+      "exams": {
+        "title": "When are the exams?",
+        "content": "Entrance exams are held from May to June. Some programs do not require exams."
+      },
+      "start": {
+        "title": "When do classes start?",
+        "content": "The academic year in Slovakia starts in September. Orientation takes place in late August."
+      }
+    },
+    "universities_list": {
+      "uk": {
+        "name": "Univerzita Komenského",
+        "city": "Bratislava",
+        "description": "The largest classical university in Slovakia with over 300 programs at all levels. One of the oldest universities in Central Europe, renowned for medicine, law, and philosophy.",
+        "programs": ["Medicine", "Law", "Philosophy", "Physics", "Mathematics", "Education", "Pharmacy"]
+      },
+      "stu": {
+        "name": "STU — Slovak University of Technology",
+        "city": "Bratislava",
+        "description": "Slovakia's leading technical university. Strong programs in IT, architecture, mechanical and electrical engineering. Active partnerships with international tech companies.",
+        "programs": ["Computer Science", "Architecture", "Mechanical Engineering", "Electrical Engineering", "Chemical Engineering", "Civil Engineering"]
+      },
+      "euba": {
+        "name": "EUBA — University of Economics in Bratislava",
+        "city": "Bratislava",
+        "description": "The best economics university in Slovakia. Programs in economics, management, finance, and business. Wide international connections and Erasmus exchange programs.",
+        "programs": ["Economics", "Management", "Finance", "Business", "Marketing", "International Relations"]
+      },
+      "tuke": {
+        "name": "TUKE — Technical University of Košice",
+        "city": "Košice",
+        "description": "The largest technical university in eastern Slovakia with modern labs and a strong engineering school. Particularly strong in IT and digital technologies.",
+        "programs": ["IT", "Electrical Engineering", "Mining", "Metallurgy", "Mechanics", "Digital Technologies"]
+      },
+      "uniza": {
+        "name": "UNIZA — University of Žilina",
+        "city": "Žilina",
+        "description": "Leading university in transport, logistics, and communication technologies. Closely connected to industry — excellent employment prospects after graduation.",
+        "programs": ["Transport", "Logistics", "Computer Science", "Mechanical Engineering", "Electrical Engineering", "Security"]
+      },
+      "truni": {
+        "name": "Trnava University",
+        "city": "Trnava",
+        "description": "A young, dynamic university with strong programs in pedagogy, arts, and healthcare. A cozy city with a lower cost of living and proximity to Bratislava.",
+        "programs": ["Education", "Arts", "Theology", "Law", "Health and Medicine", "Media"]
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Pre kadého — Online Slovak Language School",
+    "instagram": "Instagram",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp",
+    "channel": "Telegram Channel"
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "nav": {
+    "home": "Domov",
+    "teachers": "Učitelia",
+    "courses": "Kurzy",
+    "admission": "Prijímanie",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "Pre kadého",
+    "subtitle": "Online kola slovenského jazyka",
+    "description": "Učíme slovenčinu online. Pomáhame s prijímaním na slovenské univerzity pre tudentov z Ruska a Slovenska.",
+    "cta": "Začať učiť"
+  },
+  "advantages": {
+    "title": "Prečo si vybrať nás?",
+    "online": {
+      "title": "Online z domova",
+      "description": "Učte sa odkiaľkoľvek na svete — potrebujete len internet a motiváciu"
+    },
+    "teachers": {
+      "title": "Skúsení učitelia",
+      "description": "Profesionálni učitelia s ročkami skúseností vo výučbe slovenčiny"
+    },
+    "admission": {
+      "title": "Prijímanie na univerzity",
+      "description": "Plná podpora prijímania na tie najlepšie univerzity na Slovensku"
+    },
+    "schedule": {
+      "title": "Pružný rozvrh",
+      "description": "Vyberte si vhodný čas na vyučovanie — prispôsobíme sa vám"
+    }
+  },
+  "about": {
+    "title": "O škole",
+    "text": "Pre kadého je online kola slovenského jazyka pre tudentov z Ruska a Slovenska. Pomáhame nielen naučiť jazyk, ale aj úspešne sa prihlásiť na slovenské univerzity. Naši učitelia sú rodilí hovoriaci so skúsenosťami práce so zahraničnými tudentmi."
+  },
+  "courses_preview": {
+    "title": "Naše kurzy",
+    "view_all": "Vetky kurzy"
+  },
+  "courses_page": {
+    "subtitle_label": "Vyučbové programy"
+  },
+  "courses": {
+    "title": "Naše kurzy",
+    "subtitle": "Vyberte si úroveň, ktorá vám vyhovuje",
+    "duration": "Trvanie",
+    "format": "Formát",
+    "online": "Online",
+    "program": "Čo sa naučíte",
+    "schedule": "Rozvrh",
+    "price": "Cena",
+    "price_info": "Ujasnite si na Telegram — prvá hodina zadarmo",
+    "signup": "Prihlásiť sa cez Telegram",
+    "first_free": "Prvá konzultácia je zadarmo",
+    "difficulty": "Úroveň obtiaže",
+    "faq": "Často kladené otázky",
+    "features": {
+      "small_groups": "Malé skupiny do 8 tudentov",
+      "listening": "Počúvanie od základov",
+      "certificate": "Certifikát po absolvovaní",
+      "speaking": "Konverzačná prax",
+      "exam_prep": "Príprava na skúšky",
+      "partner_exercises": "Párové cvičenia",
+      "academic": "Akademická slovenčina",
+      "uni_prep": "Príprava na univerzitu",
+      "media_analysis": "Analýza mediálnych textov"
+    },
+    "levels": {
+      "a0a1": {
+        "name": "Začiatočník (A0–A1)",
+        "description": "Ideálne pre úplných začiatočníkov. Naučte sa základné frázy, čítanie a výslovnosť.",
+        "duration": "3 mesiace",
+        "program": [
+          "Základné frázy a pozdravy",
+          "Abeceda a výslovnosť",
+          "Čítanie jednoduchých textov",
+          "Základy gramatiky"
+        ],
+        "schedule": "2 hodiny týždenne po 60 minút"
+      },
+      "a2b1": {
+        "name": "Stredne pokročilý (A2–B1)",
+        "description": "Pre tých, ktorí už poznajú základy. Hlbšia gramatika, konverzácia, príprava na skúšky.",
+        "duration": "6 mesiacov",
+        "program": [
+          "Pokročilá gramatika",
+          "Konverzačná prax",
+          "Počúvanie a porozumenie",
+          "Príprava na skúšky"
+        ],
+        "schedule": "2 hodiny týždenne po 60 minút"
+      },
+      "b2plus": {
+        "name": "Pokročilý (B2+)",
+        "description": "Pre sebaistých používateľov. Akademická slovenčina, príprava na štúdium na univerzite.",
+        "duration": "6 mesiacov",
+        "program": [
+          "Akademická slovenčina",
+          "Písanie esejí",
+          "Analýza textov",
+          "Príprava na univerzitné štúdium"
+        ],
+        "schedule": "2 hodiny týždenne po 90 minút"
+      }
+    },
+    "faq_items": {
+      "how": "Ako prebiehajú hodiny?",
+      "how_answer": "Hodiny prebiehajú online cez videohovor. Dostanete odkaz na hodinu a vetky potrebné materiály.",
+      "book": "Potrebujem učebnicu?",
+      "book_answer": "Poskytujeme vetky učebné materiály v elektronickej podobe. Ďalšie učebnice sú odporúčané, ale nie povinné.",
+      "miss": "Môžem vynechať hodinu?",
+      "miss_answer": "Áno, môžete vynechať až 2 hodiny za kurz. Poskytneme vám záznam z hodiny a domácu úlohu."
+    }
+  },
+  "teachers": {
+    "title": "Naši učitelia",
+    "subtitle": "Skúsení profesionáli, ktorí milujú výučbu slovenčiny",
+    "experience": "rokov skúseností",
+    "bio": "Viac",
+    "placeholder_bio": "Skúsený učiteľ slovenského jazyka s ročkami skúseností s prácou so zahraničnými tudentami. Špecializuje sa na komunikatívnu metódu výučby."
+  },
+  "admission": {
+    "title": "Prijímanie na Slovensko",
+    "subtitle": "Vetko, čo potrebujete vedieť o prijímaní na slovenské univerzity",
+    "page_label": "Prijímanie",
+    "universities_subtitle": "Najväčšie slovenské univerzity, kam pomáhame našim absolventom úspešne sa prihlásiť",
+    "students_count": "študentov",
+    "founded_in": "Založená v roku",
+    "requirements": "Požiadavky",
+    "deadlines": "Termíny",
+    "universities": "Populárne univerzity",
+    "consultation": "Bezplatná konzultácia na Telegram",
+    "cta_free": "Zadarmo",
+    "cta_title": "Potrebujete pomoc s prijímaním?",
+    "cta_description": "Naši špecialisti vám bezplatne poradia vo všetkých otázkach týkajúcich sa prijímania na slovenské univerzity",
+    "cta_button": "Napísať na Telegram",
+    "requirements_items": {
+      "language": {
+        "title": "Certifikát úrovne slovenského jazyka",
+        "content": "Na prijímanie na slovenskú univerzitu je potrebný certifikát úrovne B1 alebo B2 podľa programu."
+      },
+      "diploma": {
+        "title": "Diplom / Vysvedčenie s notárskym prekladom",
+        "content": "Treba poskytnúť preložený a overený dokument o vzdelaní."
+      },
+      "passport": {
+        "title": "Cestovný pas",
+        "content": "Platný cestovný pas s min. 6 mesiacmi platnosti."
+      },
+      "medical": {
+        "title": "Lekársky preukaz",
+        "content": "Lekársky preukaz o zdravotnom stave preložený do slovenčiny."
+      }
+    },
+    "deadlines_items": {
+      "when_apply": {
+        "title": "Kedy podať dokumenty?",
+        "content": "Prijímanie dokumentov prebieha zvyčajne od februára do apríla. Odporúčame začať prípravu rok vopred."
+      },
+      "exams": {
+        "title": "Kedy sú prijímacie skúšky?",
+        "content": "Prijímacie skúšky prebiehajú od mája do júna. Niektoré programy nevyžadujú skúšky."
+      },
+      "start": {
+        "title": "Kedy začína školský rok?",
+        "content": "Školský rok na Slovensku začína v septembri. Orientácia prebieha koncom augusta."
+      }
+    },
+    "universities_list": {
+      "uk": {
+        "name": "Univerzita Komenského",
+        "city": "Bratislava",
+        "description": "Najväčšia klasická univerzita na Slovensku s viac ako 300 programmi na vetkých úrovniach. Jedna z najstarších univerzít strednej Európy, známa najmä lekárskou, právnickou a filozofickou fakultou.",
+        "programs": ["Medicína", "Právo", "Filozofia", "Fyzika", "Matematika", "Pedagogika", "Farmácia"]
+      },
+      "stu": {
+        "name": "STU — Slovenská technická univerzita",
+        "city": "Bratislava",
+        "description": "Vedúca technická univerzita na Slovensku. Silné programy v IT, architektúre, strojárstve a elektrotechnike. Aktívna spolupráca s medzinárodnými technologickými spoločnosťami.",
+        "programs": ["Informatika", "Architektúra", "Strojárstvo", "Elektrotechnika", "Chemické inžinierstvo", "Stavebné inžinierstvo"]
+      },
+      "euba": {
+        "name": "EUBA — Ekonomická univerzita v Bratislave",
+        "city": "Bratislava",
+        "description": "Najlepšia ekonómická univerzita na Slovensku. Programy v oblasti ekonomiky, manažmentu, financií a podnikania. Široké medzinárodné väzby a program Erasmus.",
+        "programs": ["Ekonomika", "Manažment", "Financie", "Podnikanie", "Marketing", "Medzinárodné vzťahy"]
+      },
+      "tuke": {
+        "name": "TUKE — Technická univerzita v Košiciach",
+        "city": "Košice",
+        "description": "Najväčšia technická univerzita východného Slovenska s modernými laboratóriami a silnou inžinierskou školou. Najmä silná v oblasti IT a digitálnych technológií.",
+        "programs": ["IT", "Elektrotechnika", "Banské inžinierstvo", "Metalurgia", "Mechanika", "Digitálne technológie"]
+      },
+      "uniza": {
+        "name": "UNIZA — Univerzita v Žiline",
+        "city": "Žilina",
+        "description": "Vedúca univerzita v oblasti dopravy, logistiky a komunikačných technológií. Tesné prepojenie s priemyslom — vynikajúce vyhliadky uplatnenia po absolvovaní.",
+        "programs": ["Doprava", "Logistika", "Informatika", "Strojárstvo", "Elektrotechnika", "Bezpečnosť"]
+      },
+      "truni": {
+        "name": "Trnavská univerzita",
+        "city": "Trnava",
+        "description": "Mladá dynamická univerzita so silnými programmi v pedagogike, umeniach a zdravotníctve. Útulné mesto s nižšími nákladmi na život a blízkosťou Bratislavy.",
+        "programs": ["Pedagogika", "Umenia", "Teológia", "Právo", "Zdravotníctvo a medicína", "Médiá"]
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Pre kadého — Online kola slovenského jazyka",
+    "instagram": "Instagram",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp",
+    "channel": "Telegram kanál"
+  }
+}
