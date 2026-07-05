@@ -82,11 +82,11 @@ export default function Header() {
 
           {/* Left: Logo */}
           <Link to="/" className="flex items-center gap-2.5 group shrink-0">
-            <div className="w-9 h-9 rounded-xl bg-primary-600 flex items-center justify-center">
-              <span className="text-white font-bold text-sm">P</span>
+            <div className="w-[72px] h-[72px] flex items-center justify-center overflow-hidden">
+              <img src="/logoofschool.png" alt="" className="w-full h-full object-cover pointer-events-none select-none" draggable="false" onContextMenu={(e) => e.preventDefault()} />
             </div>
             <span className="text-lg font-semibold text-dark tracking-tight group-hover:text-primary-600 transition-colors">
-              Pre kadého
+              Pre každého
             </span>
           </Link>
 
