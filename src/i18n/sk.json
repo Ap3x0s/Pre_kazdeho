@@ -7,13 +7,20 @@
     "contact": "Kontakt"
   },
   "hero": {
-    "title": "Pre kadého",
+    "title": "Pre každého",
     "subtitle": "Online kola slovenského jazyka",
     "description": "Učíme slovenčinu online. Pomáhame s prijímaním na slovenské univerzity pre tudentov z Ruska a Slovenska.",
-    "cta": "Začať učiť"
+    "cta": "Začať učiť",
+    "stats": {
+      "students": "študentov",
+      "admitted": "prijatých na univerzity",
+      "universities": "známych univerzít",
+      "experience": "rokov skúseností"
+    }
   },
   "advantages": {
     "title": "Prečo si vybrať nás?",
+    "subtitle": "Vytvorili sme podmienky pre pohodlné a efektívne vzdelávanie",
     "online": {
       "title": "Online z domova",
       "description": "Učte sa odkiaľkoľvek na svete — potrebujete len internet a motiváciu"
@@ -33,7 +40,47 @@
   },
   "about": {
     "title": "O škole",
-    "text": "Pre kadého je online kola slovenského jazyka pre tudentov z Ruska a Slovenska. Pomáhame nielen naučiť jazyk, ale aj úspešne sa prihlásiť na slovenské univerzity. Naši učitelia sú rodilí hovoriaci so skúsenosťami práce so zahraničnými tudentmi."
+    "text": "Pre kadého je online kola slovenského jazyka pre tudentov z Ruska a Slovenska. Pomáhame nielen naučiť jazyk, ale aj úspešne sa prihlásiť na slovenské univerzity. Naši učitelia sú rodilí hovoriaci so skúsenosťami práce so zahraničnými tudentmi.",
+    "subtitle_online": "Učte sa slovenčinu s najlepšími učiteľmi online",
+    "link_teachers": "Zoznámte sa s učiteľmi"
+  },
+  "universities": {
+    "graduates_study": "Naši absolventi študujú na"
+  },
+  "testimonials": {
+    "title": "Recenzie študentov",
+    "subtitle": "Čo hovoria naši študenti o štúdiu"
+  },
+  "cta": {
+    "title": "Pripravení začať učiť sa slovenčinu?",
+    "description": "Prihláste sa na bezplatnú konzultáciu a vyberieme pre vás optimálny program vzdelávania",
+    "button": "Získať konzultáciu"
+  },
+  "how_it_works": {
+    "title": "Ako to funguje",
+    "step1_title": "Prihláste sa cez Telegram",
+    "step1_description": "Kontaktujte nás a získajte bezplatnú konzultáciu",
+    "step2_title": "Vyberte si kurz a začnite učiť",
+    "step2_description": "Vyberieme program podľa vašej úrovne a cieľov",
+    "step3_title": "Prihláste sa na univerzitu s nami",
+    "step3_description": "Pomôžeme s dokumentmi a prijímaním"
+  },
+  "teacher_egor": {
+    "name": "Antonov Egor",
+    "title": "Učiteľ slovenčiny C2",
+    "bio": "Vyberajúc si mňa, získavate záruku úspechu v komunikačných zručnostiach v akejkoľvek oblasti v slovenčine. Študoval som na najlepšej jazykovej škole na Slovensku na Univerzite Mateja Bela, získal som vzdelanie na najlepšej technickej univerzite na Slovensku (STU). Pomáham s prijímaním na slovenské univerzity, prípravou dokumentov a praxou s rodilými hovoriacimi.",
+    "education_label": "Vzdelanie:",
+    "experience_label": "Pracovné skúsenosti:",
+    "education": [
+      "Univerzita Mateja Bela v Banskej Bystrici",
+      "Slovenská technická univerzita v Bratislave (STU)",
+      "Speak ASAP"
+    ],
+    "experience": [
+      "Land Rover (Jaguar) Slovakia",
+      "Jazyková škola Speak ASAP",
+      "Viac ako 5 rokov individuálnych a skupinových hodín"
+    ]
   },
   "courses_preview": {
     "title": "Naše kurzy",

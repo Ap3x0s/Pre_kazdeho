@@ -182,8 +182,7 @@ export default function Admission() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="bg-dark rounded-3xl px-8 sm:px-12 py-14 text-center relative overflow-hidden">
             <div className="absolute inset-0">
-              <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-primary-600/20 rounded-full blur-[80px]" />
-              <div className="absolute bottom-0 left-0 w-[200px] h-[200px] bg-primary-400/10 rounded-full blur-[60px]" />
+              <img src="/assistancefont.png" alt="" className="absolute inset-0 w-full h-full object-cover opacity-30 pointer-events-none select-none" draggable="false" />
             </div>
             <div className="relative">
               <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white/10 rounded-full text-sm text-white/60 mb-5 backdrop-blur-sm border border-white/10">

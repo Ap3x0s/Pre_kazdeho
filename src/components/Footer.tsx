@@ -24,10 +24,10 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
           {/* Logo */}
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-primary-600 flex items-center justify-center">
-              <span className="text-white font-bold text-xs">P</span>
+            <div className="w-16 h-16 flex items-center justify-center overflow-hidden">
+              <img src="/logoofschool.png" alt="" className="w-full h-full object-cover pointer-events-none select-none" draggable="false" onContextMenu={(e) => e.preventDefault()} />
             </div>
-            <span className="text-base font-semibold text-dark tracking-tight">Pre kadého</span>
+            <span className="text-base font-semibold text-dark tracking-tight">Pre každého</span>
           </div>
 
           {/* Social icons */}
